@@ -48,7 +48,7 @@ Canada Life’s core purpose is **"to improve the financial, physical and mental
 
 ## Team
 
-* **Sahaib Rakhra** — `[Role]`
-* `[Teammate 2]` — `[Role]`
-* `[Teammate 3]` — `[Role]`
-* `[Teammate 4]` — `[Role]`
+* **Audrey Liang** 
+* **Lily Nguyen**
+* **Nathan Lin** 
+* **Sahaib Rakhra**
