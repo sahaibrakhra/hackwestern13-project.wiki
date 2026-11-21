@@ -12,8 +12,7 @@ Use the links below to navigate the project's technical specifications, design a
 
 * **[[Functional-Requirements]]** — Core feature matrix (`FR-01` to `FR-08`), priority levels, acceptance criteria, and the core system feedback loop.
 * **[[Non-Functional Requirements]]** — Quality attributes (`NFR-01` to `NFR-07`), Finch-inspired aesthetic principles, privacy standards, and performance targets.
-* **[[System-Architecture]]** *(Coming Soon)* — Tech stack breakdown, data models, and mascot state logic.
-* **[[Demo-Script]]** *(Coming Soon)* — Live pitch walkthrough and judging flow.
+* **[[System-Architecture]]** — Tech stack breakdown, data models, and mascot state logic.
 
 ---
 
