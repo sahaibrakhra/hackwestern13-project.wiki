@@ -8,7 +8,7 @@
 
 ## Wiki Directory
 
-Use the links below to navigate the project's technical specifications, design philosophy, and architecture:
+Use the links below to navigate the project's technical specifications, design approach, and architecture:
 
 * **[[Home]]** — Project overview, mission alignment, and wiki navigation.
 * **[[Functional-Requirements]]** — Core feature matrix (`FR-01` to `FR-08`), priority levels, acceptance criteria, and the core system feedback loop.
